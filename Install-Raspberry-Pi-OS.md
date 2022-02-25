@@ -10,4 +10,12 @@ You can view a [video explaining overviewing the install process](https://www.yo
 
 5. Select the micro-SD card in the imager. Write the image to the card.
 
-6. Insert the micro-SD card into the Pi. Plug power into the Pi. 
+6. Insert the micro-SD card into the Pi. Plug power into the Pi.
+
+## Post-Install Setup
+
+1. Change the "pi" user's password. `passwd`
+
+2. Perform updates to software `sudo apt update && sudo apt upgrade`
+
+3. Disable the "fake" hardware clock the Raspberry Pi OS uses by default. `sudo systemctl disable --now fake-hwclock.service` This will stop the service immediately and will prevent it from starting at boot.
