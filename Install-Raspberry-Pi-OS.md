@@ -1,5 +1,3 @@
-## Install Raspberry Pi OS
-
 You can view a [video explaining overviewing the install process](https://www.youtube.com/watch?v=ntaXWS8Lk34).
 
 1. Navigate to the [Raspberry Pi software page](https://www.raspberrypi.com/software/).
