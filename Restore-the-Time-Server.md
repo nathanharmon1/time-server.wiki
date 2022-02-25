@@ -1,4 +1,4 @@
-First, install Raspberry Pi OS.
+First, [install Raspberry Pi OS by following the wiki instructions](https://github.com/nathanharmon1/time-server/wiki/Install-Raspberry-Pi-OS).
 
 ## Post-Install Setup
 
