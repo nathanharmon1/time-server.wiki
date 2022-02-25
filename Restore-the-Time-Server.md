@@ -1,20 +1,14 @@
-## Install Raspberry Pi OS
-
-You can view a [video explaining overviewing the install process](https://www.youtube.com/watch?v=ntaXWS8Lk34).
-
-1. Navigate to the [Raspberry Pi software page](https://www.raspberrypi.com/software/).
-
-2. Download the Raspberry Pi Imager for your current operating system.
-
-3. Insert a micro-SD card into your device.
-
-4. Select Raspberry Pi OS *including the built in desktop*. With a Raspberry Pi 4 and other Pis, either a 32-bit or 64-bit OS is acceptable.
-
-5. Select the micro-SD card in the imager. Write the image to the card.
-
-6. Insert the micro-SD card into the Pi. Plug power into the Pi. 
+First, install Raspberry Pi OS.
 
 ## Post-Install Setup
+
+1. Change the "pi" user's password. `passwd`
+
+2. Perform updates to software `sudo apt update && sudo apt upgrade`
+
+3. Disable the "fake" hardware clock the Raspberry Pi OS uses by default. `sudo systemctl disable --now fake-hwclock.service` This will stop the service immediately and will prevent it from starting at boot.
+
+4. Install the NTP time server software `sudo apt install openntpd`
 
 ## Setup Monitor/The Ability to View Time on Screen
 
