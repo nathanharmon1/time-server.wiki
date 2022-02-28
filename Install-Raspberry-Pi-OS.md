@@ -8,7 +8,7 @@ You can view a [video explaining overviewing the install process](https://www.yo
 
 3. Insert a micro-SD card into your device.
 
-4. Select Raspberry Pi OS *including the built in desktop*. With a Raspberry Pi 4 and other Pis, either a 32-bit or 64-bit OS is acceptable.
+4. If the time server/host is being setup, select Raspberry Pi OS *including the built in desktop*. If a time node is being setup, *select Raspberry Pi OS Lite* which lacks a desktop environment. With a Raspberry Pi 4 and other Pis, either a 32-bit or 64-bit OS is acceptable.
 
 5. Select the micro-SD card in the imager. Write the image to the card.
 
