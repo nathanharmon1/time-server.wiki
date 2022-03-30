@@ -20,23 +20,23 @@ The time nodes are designed to be run on Raspberry Pis. Specifically a Raspberry
 
 The time server and the monitor to view time are designed to run on the same machine. We designed this to work on a Raspberry Pi 4 Model B 2GB, though any Linux environment should work provided software dependencies on OpenNTPD, Python, and Go can be met. Any compiled portions may need to be recompiled for architectures other than armv7.
 
-### Domain and range
+### Domain and Range
 
 Should the time system which we are designing catastrophically fail for any reason, no threat is posed to drivers on Sturdy Rd due to inflatable screens being used ([as seen in this picture](https://marvel-b1-cdn.bc0a.com/f00000000181213/www.valpo.edu/college-of-engineering/wp-content/uploads/sites/56/nggallery/solar-research-facility/Solar-17.jpg)). Nonetheless, providing time to the heliostat's computer consistently is a requirement, as the available time during the summer for research to occur is limited. Time should be provided according to the Network Time Protocol (NTP).
 
-### Functions realized and algorithms used
+### Functions Realized and Algorithms Used
 
-### Input-output formats
+### Input-Output Formats
 
-### Operating instructions
+### Operating Instructions
 
 ### Options
 
-### Running time
+### Running Time
 
 The program should execute as fast as possible to mitigate any delay in time due to long computation time. During performance testing, any bottlenecks we identified will be mathematically adjusted using a constant.
 
-### Accuracy and checking
+### Accuracy and Vhecking
 
 #### Accuracy
 
