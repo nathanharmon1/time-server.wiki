@@ -1,6 +1,6 @@
 ## Flash the OS Image
 
-You can view a [video explaining overviewing the install process](https://www.youtube.com/watch?v=ntaXWS8Lk34).
+You can view a [video explaining over-viewing the install process](https://www.youtube.com/watch?v=ntaXWS8Lk34).
 
 1. Navigate to the [Raspberry Pi software page](https://www.raspberrypi.com/software/).
 
@@ -8,7 +8,7 @@ You can view a [video explaining overviewing the install process](https://www.yo
 
 3. Insert a micro-SD card into your device.
 
-4. If the time server/host is being setup, select Raspberry Pi OS *including the built in desktop*. If a time node is being setup, *select Raspberry Pi OS Lite* which lacks a desktop environment. With a Raspberry Pi 4 and other Pis, either a 32-bit or 64-bit OS is acceptable.
+4. If the time server/host is being setup, select Raspberry Pi OS *including the built in desktop*. If a time node is being setup, *select Raspberry Pi OS Lite* which lacks a desktop environment. With a Raspberry Pi 4 and other Pis, either a 32-bit or 64-bit OS is acceptable. If you are uncertain, install the Raspberry Pi OS *including the built in desktop* as you can disable the desktop later on.
 
 5. Select the micro-SD card in the imager. Write the image to the card.
 
