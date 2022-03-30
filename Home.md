@@ -36,7 +36,7 @@ Should the time system which we are designing catastrophically fail for any reas
 
 The program should execute as fast as possible to mitigate any delay in time due to long computation time. During performance testing, any bottlenecks we identified will be mathematically adjusted using a constant.
 
-### Accuracy and Vhecking
+### Accuracy and Checking
 
 #### Accuracy
 
