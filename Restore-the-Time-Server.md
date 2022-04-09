@@ -1,4 +1,4 @@
-First, [install Raspberry Pi OS by following the wiki instructions](https://github.com/nathanharmon1/time-server/wiki/Install-Raspberry-Pi-OS).
+First, [install Raspberry Pi OS by following the wiki instructions](https://github.com/nathanharmon1/time-server/wiki/Install-Raspberry-Pi-OS) or use our custom image in the repository time_server.img and flash that to the Raspberry Pi OS. **If you use the custom image you can skip these steps.**
 
 ## Setup the NTP server software
 
