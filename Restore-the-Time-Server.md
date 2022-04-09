@@ -2,14 +2,22 @@ First, [install Raspberry Pi OS by following the wiki instructions](https://gith
 
 ## Setup the NTP server software
 
-1. Install the NTP time server software `sudo apt install openntpd`
+1. Open a terminal and run `sudo apt install openntpd`. This will install the NTP software.
+
+2. In the terminal, run the command `sudo nano /etc/ntpd.conf`. This will put you into a text editor inside of the config file for the NTP server.
+
+3. At the bottom of the file on a new, empty line, add the line `listen on *`.
+
+4. Hit Ctrl+S (Control and S) to save the file and then hit Ctrl+X to exit the file.
+
+5. Run the command `sudo systemctl enable --now openntpd.service`.
 
 ## Setup Visual Time on Computer Monitor
 
 1. Open a new terminal.
 
-2. Clone the repository: `git clone https://github.com/nathanharmon1/time-server.git`
+2. Clone the repository by running the command `git clone https://github.com/nathanharmon1/time-server.git`.
 
-3. Open the site in a browser: `chromium --app=/home/pi/time-server/clock/index.html`
+3. Open the website in a browser by running `chromium --app=/home/pi/time-server/clock/index.html`.
 
-4. Fullscreen the app by pressing F11.
+4. Set the browser to full-screen by pressing F11.
