@@ -12,6 +12,11 @@ First, [install Raspberry Pi OS by following the wiki instructions](https://gith
 
 5. Run the command `sudo systemctl enable --now openntpd.service`.
 
+## Install the necessary packages
+In order to install packages, you have to run `sudo apt-get install <package name>` where '<package name>' is the name of the package listed below. The packages that should be installed are:
+* openssh
+* sshfs
+
 ## Setup Visual Time on Computer Monitor
 
 1. Open a new terminal.
