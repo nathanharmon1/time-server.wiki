@@ -23,6 +23,8 @@ In order to install packages, you have to run `sudo apt-get install <package nam
 
 2. Clone the repository by running the command `git clone https://github.com/nathanharmon1/time-server.git`.
 
-3. Open the website in a browser by running `chromium --app=/home/pi/time-server/clock/index.html`.
+3. TODO: Setup systemd service for webclock
 
-4. Set the browser to full-screen by pressing F11.
+4. Open the website in a browser by running `chromium --app=localhost:8080`.
+
+5. Set the browser to full-screen by pressing F11.
