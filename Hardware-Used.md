@@ -10,4 +10,4 @@
 | GPS Receiver | Adafruit Ultimate GPS HAT for Raspberry Pi - Mini Kit | https://www.adafruit.com/product/2324 | Get GPS signal from satellites. |
 | GPS Antenna | GPS Antenna - External Active Antenna - 3-5V 28dB 5 Meter SMA | https://www.adafruit.com/product/960 | Extend the antenna for the GPS receiver to boost reception while indoors. |
 | NIST Atomic Clock Receiver | CANADUINO 60kHz Atomic Clock Receiver Module V3 WWVB MSF JJY60  | https://www.amazon.com/dp/B01KH3VEGS | Get time from NIST broadcast. |
-| Pi Case | A custom case. | **URL to design of case plans go here** | Case is designed for 4 Raspberry Pi 4 Model B 2GB with receiver/RTC HATs and power supplies. |
+| Pi Case | A custom case designed by Cole Briggs. | **URL to design of case plans go here** Licensed under *TODO*. | Case is designed for 4 Raspberry Pi 4 Model B 2GB with receiver/RTC HATs and power supplies. |
