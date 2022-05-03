@@ -14,13 +14,11 @@ On the off chance these directions change in future Raspberry Pi revisions, [see
 
 2. Select **Serial**
 
-3. Select **NO**
+3. Select **NO**, **YES**, and then **OK**
 
-4. Select **YES**
+4. Select **FINISH** and select **YES**. If there was not a prompt to click **YES**, run **sudo shutdown -h now** to shutdown your Pi safely
 
-5. Select **FINISH** and select **YES**. If there was not a prompt to click **YES**, run **sudo shutdown -h now** to shutdown your Pi safely
-
-6. Remove power, attach the Adafruit GPS hat, and power on the Pi. After rebooting the above changes should take effect
+5. Remove power, attach the Adafruit GPS hat, and power on the Pi. After rebooting the above changes should take effect
 
 ### Install the necessary packages
 In order to install packages, you have to run `sudo apt-get install <package name>` where '<package name>' is the name of the package listed below. The packages that should be installed are:
