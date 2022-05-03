@@ -18,7 +18,7 @@ On the off chance these directions change in future Raspberry Pi revisions, [see
 
 4. Select **YES**
 
-5. Run **sudo shutdown -h now** to shutdown your Pi safely
+5. Select **FINISH** and select **YES**. If there was not a prompt to click **YES**, run **sudo shutdown -h now** to shutdown your Pi safely
 
 6. Remove power, attach the Adafruit GPS hat, and power on the Pi. After rebooting the above changes should take effect
 
