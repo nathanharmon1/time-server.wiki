@@ -27,4 +27,5 @@ In order to install packages, you have to run `sudo apt-get install <package nam
 
 ### FAQ & Help
 **Q:** I am not getting any GPS data! What should I do?
+
 **A:** Make sure that the GPS antennae is attached properly to the GPS hat. Go through the raspi-config instructions again to make sure that all of that is enabled correctly. If it still does not work, try running `stty -F /dev/serial0 raw 9600 cs8 clocal -cstopb` and then `cat /dev/serial0`. If you start to get output, your problem should be solved and you should be good to run the program again.
