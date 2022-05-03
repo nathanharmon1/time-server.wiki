@@ -16,7 +16,7 @@ On the off chance these directions change in future Raspberry Pi revisions, [see
 
 3. Select **NO**
 
-4. Keep the Serial Port Hardware enabled
+4. Select **YES**
 
 5. Run **sudo shutdown -h now** to shutdown your Pi safely
 
